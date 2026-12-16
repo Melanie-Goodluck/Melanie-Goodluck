@@ -5,7 +5,7 @@ Open to relocation · On-site, hybrid and remote opportunities
 
 I build AI-powered applications and full-stack software, with a focus on practical workflows, clear interfaces and evaluation.
 
-I hold an MSc in Data Science and Artificial Intelligence from the University of Hull. Previously, I worked as a Machine Learning Research Assistant at Queen Mary University of London, contributing to JBEval, a research tool for comparing Jupyter Notebook submissions.
+I hold an MSc in Data Science and Artificial Intelligence from the University of Hull. Previously, I worked as an AI Research Assistant at Queen Mary University of London, contributing to JBEval, a research tool for comparing Jupyter Notebook submissions.
 
 [Explore my portfolio](https://omotolani-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/omotolani-adetoun-goodluck-b22a01287/) · [Email](mailto:goodluckadetoun@gmail.com)
 
@@ -49,14 +49,14 @@ A movie and TV discovery and rental application with favourites, profile customi
 
 ## Research experience
 
-**Machine Learning Research Assistant — Queen Mary University of London**  
+**AI Research Assistant — Queen Mary University of London**  
 February–October 2026
 
 Contributed to JBEval, which helps reviewers investigate similarities across code, text and outputs in Jupyter Notebook submissions.
 
 - Developed the interface and FastAPI service for configuring comparisons and reviewing results.
 - Built visualisations connecting similarity results to notebook evidence.
-- Fixed a cell-mapping issue affecting annotation placement.
+- Fixed cell-mapping issues affecting annotation placement.
 - Contributed to university-server deployment and presented the work at the Festival of Education.
 
 ## Technical toolkit
